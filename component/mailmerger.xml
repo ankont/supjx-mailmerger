@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade" version="4.0">
+  <name>com_mailmerger</name>
+  <title>MailMerger</title>
+
+  <author>Kontarinis Andreas — with help from ChatGPT</author>
+  <authorEmail>ankont@sch.gr</authorEmail>
+  <authorUrl>https://superor.wordpress.com/</authorUrl>
+  <creationDate>2025-09-27</creationDate>
+  <copyright>© 2025 Kontarinis Andreas — with help from ChatGPT</copyright>
+  <license>GNU General Public License version 2 or later</license>
+  <version>1.0.0</version>
+  <description>COM_MAILMERGER_DESC</description>
+
+  <!-- ΕΝΑ PSR-4 root για όλο το component -->
+  <namespace path="src">SuperSoft\Component\MailMerger</namespace>
+
+  <!-- FRONTEND files -->
+  <files folder="site">
+    <filename>index.html</filename>
+    <folder>services</folder>
+    <folder>tmpl</folder>
+    <folder>src</folder>
+  </files>
+
+  <!-- FRONTEND languages -->
+  <languages folder="site/language">
+    <language tag="en-GB" client="site">en-GB/en-GB.com_mailmerger.ini</language>
+    <language tag="en-GB" client="site">en-GB/en-GB.com_mailmerger.sys.ini</language>
+    <language tag="el-GR" client="site">el-GR/el-GR.com_mailmerger.ini</language>
+    <language tag="el-GR" client="site">el-GR/el-GR.com_mailmerger.sys.ini</language>
+    <language tag="de-DE" client="site">de-DE/de-DE.com_mailmerger.ini</language>
+    <language tag="de-DE" client="site">de-DE/de-DE.com_mailmerger.sys.ini</language>
+    <language tag="fr-FR" client="site">fr-FR/fr-FR.com_mailmerger.ini</language>
+    <language tag="fr-FR" client="site">fr-FR/fr-FR.com_mailmerger.sys.ini</language>
+  </languages>
+
+  <!-- BACKEND (administrator) -->
+  <administration>
+    <menu>MailMerger</menu>
+
+    <files folder="admin">
+      <filename>index.html</filename>
+      <filename>config.xml</filename>
+      <folder>services</folder>
+      <folder>tmpl</folder>
+      <folder>src</folder>
+    </files>
+
+    <!-- BACKEND languages -->
+    <languages folder="admin/language">
+      <language tag="en-GB" client="administrator">en-GB/en-GB.com_mailmerger.ini</language>
+      <language tag="en-GB" client="administrator">en-GB/en-GB.com_mailmerger.sys.ini</language>
+      <language tag="el-GR" client="administrator">el-GR/el-GR.com_mailmerger.ini</language>
+      <language tag="el-GR" client="administrator">el-GR/el-GR.com_mailmerger.sys.ini</language>
+      <language tag="de-DE" client="administrator">de-DE/de-DE.com_mailmerger.ini</language>
+      <language tag="de-DE" client="administrator">de-DE/de-DE.com_mailmerger.sys.ini</language>
+      <language tag="fr-FR" client="administrator">fr-FR/fr-FR.com_mailmerger.ini</language>
+      <language tag="fr-FR" client="administrator">fr-FR/fr-FR.com_mailmerger.sys.ini</language>
+    </languages>
+  </administration>
+</extension>

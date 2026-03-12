@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+  <layout title="COM_MAILMERGER_VIEW_SEND_TITLE" option="COM_MAILMERGER_VIEW_SEND_DESC">
+    <message>COM_MAILMERGER_VIEW_SEND_DESC</message>
+  </layout>
+
+  <!-- Αν θες πεδία ειδικά για το menu item, βάλε τα εδώ -->
+  <fields name="params">
+    <fieldset name="basic" label="JGLOBAL_FIELDSET_OPTIONS">
+      <!-- Παράδειγμα: override του subject prefix για αυτό το menu item -->
+      <field name="subject_prefix" type="text"
+             label="COM_MAILMERGER_FIELD_SUBJECT_PREFIX_LABEL"
+             description=" "
+             filter="raw"
+             useglobal="true" />
+
+      <field name="batch_size" type="number"
+             label="COM_MAILMERGER_FIELD_BATCH_SIZE_LABEL"
+             min="1"
+             useglobal="true" />
+
+      <field name="batch_delay" type="number"
+             label="COM_MAILMERGER_FIELD_BATCH_DELAY_LABEL"
+             min="0"
+             useglobal="true" />
+    </fieldset>
+  </fields>
+</metadata>
